@@ -7,10 +7,16 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Build outputs
 dist
 dist-ssr
+build
 *.local
+.vite/
 
 # Editor directories and files
 .vscode/*
@@ -27,3 +33,9 @@ dist-ssr
 .env
 .env.local
 .env.*.local
+frontend/.env
+backend/.env
+
+# OS files
+Thumbs.db
+.DS_Store
